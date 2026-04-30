@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 4.1)
+project(VariData C)
+
+set(CMAKE_C_STANDARD 23)
+
+add_executable(VariData main.c
+        VariData.h
+        printPerson.c
+        measurement.c)
